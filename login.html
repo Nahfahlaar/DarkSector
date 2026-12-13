@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <div class="logo">
+          <img src="images/logo.png" alt="Тёмный сектор">
+        </div>
+
+        <nav class="navigation">
+          <div class="nav-links">
+            <a href="index.html" class="underline-hover">Главная</a>
+            <a href="services.html" class="underline-hover">Услуги</a>
+            <a href="contacts.html" class="underline-hover">Контакты</a>
+          </div>
+
+          <a href="login.html" class="login underline-hover">Вход/Регистрация</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="login-hero">
+        <div class="hero-text">
+          <h1>Вход</h1>
+
+          <p>
+            Личный кабинет позволяет отслеживать проекты,<br>
+            получать отчёты и управлять доступом команды.
+          </p>
+
+          <div class="login-tabs-container">
+            <div class="login-tabs">
+              <button type="button" class="active" data-tab="login">Вход</button>
+              <button type="button" data-tab="register">Регистрация</button>
+            </div>
+            <div class="divider"></div>
+          </div>
+
+          <form class="login-form">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="your@mail.ru" required>
+            </div>
+
+            <div class="form-group">
+              <label for="password" id="password-label">Пароль</label>
+              <input type="password" id="password" placeholder="Введите пароль" required>
+            </div>
+
+            <div class="form-group" id="repeat-password-group" hidden>
+              <label for="repeat-password">Введите пароль повторно</label>
+              <input type="password" id="repeat-password" placeholder="Введите пароль повторно">
+            </div>
+
+            <div class="login-actions">
+              <button type="submit" id="submit-button">Войти</button>
+
+              <a href="#" class="text-20" id="forgot-password"> Забыли Email или пароль? → </a>
+            </div>
+          </form>
+          <div class="popup-overlay" id="forgot-popup" hidden>
+            <div class="popup popup-forgot">
+              <h3>Забыли пароль?</h3>
+
+              <p>Введите Email и мы отправим форму на восстановление пароля</p>
+
+              <div class="forgot-popup-field">
+                <label for="recovery-email">Email</label>
+                <input type="email" id="recovery-email" placeholder="your@mail.ru">
+              </div>
+
+              <button type="button" id="recovery-submit">Отправить</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/loginPage/Hero.png" alt="Вход">
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-top">
+          <img src="images/logo.png" alt="Тёмный сектор" class="footer-logo">
+
+          <div class="languages">
+            <a href="#" class="underline-hover">RU</a>
+            <a href="#" class="underline-hover">EN</a>
+            <a href="#" class="underline-hover">DE</a>
+            <a href="#" class="underline-hover">FR</a>
+            <a href="#" class="underline-hover">ES</a>
+            <a href="#" class="underline-hover">IT</a>
+            <a href="#" class="underline-hover">PL</a>
+            <a href="#" class="underline-hover">JA</a>
+            <a href="#" class="underline-hover">ZH</a>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="cookie-info">
+          Сайт использует файлы <b class="underline-hover">cookie</b> для корректной работы и
+          улучшения качества обслуживания.
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="footer-bottom">
+          <p>© 2026, «Тёмный сектор»</p>
+
+          <div class="footer-links underline-hover">
+            <a href="#">Политика использования Cookies</a>
+            <span>|</span>
+            <a href="#">Политика конфиденциальности</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const tabButtons = document.querySelectorAll('.login-tabs button');
+
+      const repeatPasswordGroup = document.getElementById('repeat-password-group');
+      const repeatPasswordInput = document.getElementById('repeat-password');
+
+      const submitButton = document.getElementById('submit-button');
+      const forgotPassword = document.getElementById('forgot-password');
+
+      const passwordLabel = document.getElementById('password-label');
+
+      tabButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const selectedTab = button.dataset.tab;
+          const isRegister = selectedTab === 'register';
+
+          tabButtons.forEach((tab) => {
+            tab.classList.toggle('active', tab === button);
+          });
+
+          repeatPasswordGroup.hidden = !isRegister;
+          repeatPasswordInput.required = isRegister;
+
+          submitButton.textContent = isRegister ? 'Регистрация' : 'Войти';
+
+          passwordLabel.textContent = isRegister ? 'Введите пароль' : 'Пароль';
+
+          forgotPassword.hidden = isRegister;
+        });
+      });
+
+      const loginForm = document.querySelector('.login-form');
+
+      loginForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        window.location.href = 'account.html';
+      });
+
+      const forgotLink = document.getElementById('forgot-password');
+      const forgotPopup = document.getElementById('forgot-popup');
+
+      forgotLink.addEventListener('click', (event) => {
+        event.preventDefault();
+        forgotPopup.hidden = false;
+      });
+
+      const recoverySubmit = document.getElementById('recovery-submit');
+
+      recoverySubmit.addEventListener('click', () => {
+        forgotPopup.hidden = true;
+      });
+    </script>
+  </body>
+</html>

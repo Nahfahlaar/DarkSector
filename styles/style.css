@@ -1,0 +1,905 @@
+
+* {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: #0B0F15;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+h2{
+    font-weight: 600;
+}
+
+b {
+    color: #FFFFFF;
+}
+
+.divider {
+    width: 100%;
+    height: 2px;
+    background-color: #B3B2B2;
+}
+
+.container {
+    width: 100%;
+    max-width: 1366px;
+    margin: 0 auto;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 80px 0;
+}
+
+
+.header {
+    width: 100%;
+    height: 100px;
+    background-color: #080A0D;
+}
+
+.header-content {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 695px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+
+a{
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+
+
+
+
+
+.hero {
+    width: 100%;
+    height: 456px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.hero-text h1{
+    font-size: 64px;
+}
+
+.hero-image img {
+    width: 670px;
+    height: auto;
+    display: block;
+}
+
+.hero-paragraph
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+
+
+.about {
+    width: 100%;
+    height: 270px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 82px;
+}
+
+.about-text{
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+}
+
+.about-images{
+    display: flex;
+    gap: 40px;
+}
+
+
+
+
+
+
+
+
+.services{
+    width: 100%;
+    height: 270px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 136px;
+}
+
+.about-text{
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+}
+
+.services-items{
+    display: flex;
+    gap: 20px;
+}
+
+.service-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
+
+
+
+.process {
+    width: 100%;
+    height: 234px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 115px;
+}
+
+.process-items {
+    display: flex;
+    gap: 18px;
+}
+
+
+.process-item {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.process-item img {
+    width: 210px;
+    height: 130px;
+}
+
+.process-item h3{
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.process-item p{
+    font-size: 16px;
+}
+
+.process-text {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 220px;
+}
+
+.stats-items {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+
+.footer {
+    width: 100%;
+    height: 326px;
+    background-color: #080A0D;
+    padding: 28px 0;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+.languages {
+    display: flex;
+    align-self: flex-end;
+    gap: 15px;
+    font-size: 24px;
+}
+
+.cookie-info {
+    font-size: 20px;
+    color: #B3B2B2;
+}
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    color: #B3B2B2;
+}
+
+
+.footer-links a{
+    color: #b3b2b2;
+}
+
+
+
+
+.form-control{
+    background-color: #0B0F15;
+}
+.form-control:focus {
+    border-color: #9D9D9D;
+    box-shadow: 0 0 0 0.15rem rgb(255, 255, 255);
+    background-color: #0B0F15;
+}
+
+.form-control::placeholder {
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+.login-hero {
+    width: 100%;
+    height: 763px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.login-hero .hero-image img {
+    width: 670px;
+    height: auto;
+    display: block;
+}
+
+.login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+.login-form input {
+    width: 100%;
+    height: 54px;
+    padding: 8px 12px;
+    background-color: #0B0F15;
+    color: #FFFFFF;
+    border: 1px solid #9D9D9D;
+    font-size: 24px;
+}
+
+.login-form input:focus {
+    border-color: #ffffff;
+}
+
+.login-form input::placeholder {
+    color: #FFFFFF;
+    opacity: 0.5;
+    font-size: 24px;
+}
+
+
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+.login-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-actions button {
+    width: 100%;
+    height: 52px;
+    background-color: #B72327;
+    color: #FFFFFF;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+
+.login-tabs {
+    display: flex;
+    gap: 50px;
+}
+
+.login-tabs button {
+    padding: 0 0 10px;
+    background: none;
+    border: none;
+    color: #B3B2B2;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.login-tabs button.active {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.login-tabs-container .divider {
+    margin-top: 0;
+}
+
+
+.login-form [hidden] {
+    display: none;
+}
+
+
+
+
+
+.account-hero{
+    width: 100%;
+    height: 296px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+
+
+.projects {
+    width: 100%;
+}
+
+.projects-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.projects-header h2 {
+    font-size: 36px;
+}
+
+.projects-header a {
+    font-size: 20px;
+}
+
+.projects-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.projects-list span{
+    font-weight: 200;
+}
+
+.project-row {
+    display: flex;
+    align-items: center;
+    min-height: 76px;
+    border-bottom: 1px solid #a8a8a886;
+}
+
+.project-number {
+    width: 25%;
+    font-size: 20px;
+}
+
+.project-info {
+    width: 37%;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.project-status {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.project-arrow {
+    width: 5%;
+    text-align: right;
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+.order-item {
+    display: flex;
+    align-items: center;
+    min-height: 60px;
+    border-bottom: 1px solid #555;
+}
+
+.order-number {
+    width: 6%;
+}
+
+.order-name {
+    width: 39%;
+    text-align: left;
+}
+
+.order-price {
+    width: 40%;
+    text-align: left;
+}
+
+.order-date {
+    width: 11%;
+    text-align: left;
+}
+
+.order-arrow {
+    width: 4%;
+    text-align: right;
+}
+
+
+
+.report-item {
+    display: flex;
+    align-items: center;
+    min-height: 79px;
+    border-bottom: 1px solid #555;
+}
+
+.report-name {
+    display: flex;
+    flex-direction: column;
+    width: 44%;
+}
+
+.report-date {
+    width: 38%;
+}
+
+.report-size {
+    width: 14%;
+}
+
+.report-arrow {
+    width: 4%;
+    text-align: right;
+}
+
+
+
+
+
+
+
+
+.account-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 10px;
+}
+
+.account-nav a,
+.account-nav button {
+    color: #B3B2B2;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.account-nav button.active {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+
+
+
+
+.account-content {
+    padding-top: 80px;
+}
+
+.account-panel:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: stretch;
+    width: 50%;
+}
+
+.profile-main p {
+    font-size: 24px;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-field {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.profile-field span {
+    display: block;
+    color: #B3B2B2;
+    font-size: 24px;
+    width: 100px;
+}
+
+.profile-field p {
+    font-size: 24px;
+}
+
+.profile-image {
+    width: 50%;
+}
+
+.profile-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+
+
+.settings-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: stretch;
+    width: 50%;
+}
+
+.settings-main p {
+    font-size: 24px;
+}
+
+.settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.settings-field {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.settings-field label {
+    width: 15%;
+    flex-shrink: 0;
+    color: #B3B2B2;
+    font-size: 24px;
+}
+
+.settings-field input {
+    width: 100%;
+    height: 32px;
+    padding: 4px 12px;
+    background: transparent;
+    border: 1px solid #777;
+    color: #FFFFFF;
+    font-size: 20px;
+}
+
+.settings-field input::placeholder {
+    color: #B3B2B2;
+}
+
+.settings-submit {
+    width: 100%;
+    height: 52px;
+    background-color: #B72327;
+    border: none;
+    color: #FFFFFF;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.settings-image {
+    width: 50%;
+}
+
+.settings-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+
+
+.team-title {
+    font-size: 36px;
+}
+
+.team-list {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+}
+
+.team-card {
+    display: flex;
+    align-items: stretch;
+    width: 33.333%;
+    min-height: 270px;
+    padding: 12px;
+    gap: 12px;
+    border: 2px dashed #B3B2B2;
+}
+
+.team-card img {
+    width: 40%;
+    height: 246px;
+    object-fit: cover;
+}
+
+.team-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.team-info h3 {
+    font-size: 24px;
+}
+
+.team-info p,
+.team-info span {
+    font-size: 20px;
+}
+
+#team-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+}
+
+
+.account-panel[hidden] {
+    display: none !important;
+}
+
+
+
+
+
+
+
+.underline-hover {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.underline-hover::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 1px;
+    background-color: #FFFFFF;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.underline-hover:hover::after {
+    opacity: 1;
+}
+
+
+
+.text-20{
+    font-size: 20px;
+}
+
+
+
+.header-content {
+    line-height: normal;
+}
+
+
+
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup {
+    background-color: #101622;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+}
+
+.popup-overlay[hidden] {
+    display: none !important;
+}
+
+
+.popup-success {
+    width: 448px;
+    min-height: 195px;
+}
+
+
+.popup-forgot {
+    width: 706px;
+    padding: 20px 46px;
+}
+
+.popup h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.popup p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.popup button {
+    width: 100%;
+    height: 52px;
+    background-color: #B72327;
+    border: none;
+    color: #FFFFFF;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.forgot-popup-field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.forgot-popup-field label {
+    font-size: 24px;
+}
+
+.forgot-popup-field input {
+    width: 100%;
+    height: 52px;
+    padding: 8px 12px;
+    background-color: transparent;
+    border: 1px solid #9D9D9D;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+.forgot-popup-field input::placeholder {
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+
+#settings-popup .popup-success {
+    min-height: 0;
+    height: 142px;
+}

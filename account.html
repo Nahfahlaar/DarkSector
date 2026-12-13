@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;400&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <div class="logo">
+          <img src="images/logo.png" alt="Тёмный сектор">
+        </div>
+
+        <nav class="navigation">
+          <div class="nav-links">
+            <a href="index.html" class="underline-hover">Главная</a>
+            <a href="services.html" class="underline-hover">Услуги</a>
+            <a href="contacts.html" class="underline-hover">Контакты</a>
+          </div>
+
+          <a href="login.html" class="login underline-hover">Вход/Регистрация</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="account-hero">
+        <div class="hero-text">
+          <h1>Личный кабинет</h1>
+
+          <p>
+            Управляйте проектами, заказами/<br>
+            и доступом к материалам.
+          </p>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/accountPage/Hero.png" alt="Личный кабинет">
+        </div>
+      </section>
+
+      <section>
+        <nav class="account-nav">
+          <button type="button" class="active underline-hover" data-tab="profile">Профиль</button>
+
+          <a href="#" class="underline-hover">Проекты</a>
+          <a href="#" class="underline-hover">Заказы</a>
+          <a href="#" class="underline-hover">Отчёты</a>
+          <a href="#" class="underline-hover">Документы</a>
+
+          <button type="button" class="underline-hover" data-tab="team">Команда</button>
+          <button type="button" class="underline-hover" data-tab="settings">Настройки</button>
+        </nav>
+
+        <div class="divider"></div>
+
+        <div class="account-content">
+          <section class="account-panel" id="profile-panel">
+            <div class="profile-info">
+              <h2>Профиль</h2>
+
+              <div class="profile-main">
+                <p>Иван.К</p>
+                <p>Компания ООО «Пример»</p>
+              </div>
+
+              <div class="profile-details">
+                <div class="profile-field">
+                  <span>Email</span>
+                  <p>ivancompany@mail.com</p>
+                </div>
+
+                <div class="profile-field">
+                  <span>Телефон</span>
+                  <p>+7(999)123-45-67</p>
+                </div>
+
+                <div class="profile-field">
+                  <span>Роль</span>
+                  <p>Администратор</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-image">
+              <img src="images/accountPage/profileImage.png" alt="Фото офиса">
+            </div>
+          </section>
+
+          <section class="account-panel" id="team-panel" hidden>
+            <h2 class="team-title">Команда</h2>
+
+            <div class="team-list">
+              <div class="team-card">
+                <img src="images/accountPage/Fedor.png" alt="Федя">
+
+                <div class="team-info">
+                  <h3>Федя</h3>
+                  <p>Системный администратор</p>
+                  <span>Следит за безопасностью и доступом.</span>
+                </div>
+              </div>
+
+              <div class="team-card">
+                <img src="images/accountPage/Sanya.png" alt="Саня">
+
+                <div class="team-info">
+                  <h3>Саня</h3>
+                  <p>Специалист по чужим дата центрам</p>
+                  <span>Ломает сервера конкурентам.</span>
+                </div>
+              </div>
+
+              <div class="team-card">
+                <img src="images/accountPage/Lenka.png" alt="Лена">
+
+                <div class="team-info">
+                  <h3>Лена</h3>
+                  <p>Сетевой инженер</p>
+                  <span>Поддерживает серверы и сеть.</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="account-panel" id="settings-panel" hidden>
+            <div class="settings-info">
+              <h2>Настройки</h2>
+
+              <div class="settings-main">
+                <p>Иван.К</p>
+                <p>Компания ООО «Пример»</p>
+              </div>
+
+              <div class="settings-form">
+                <div class="settings-field">
+                  <label for="settings-email">Email</label>
+                  <input type="email" id="settings-email" placeholder="ivancompany@mail.com">
+                </div>
+
+                <div class="settings-field">
+                  <label for="settings-phone">Телефон</label>
+                  <input type="tel" id="settings-phone" placeholder="+7(999)123-45-67">
+                </div>
+
+                <div class="settings-field">
+                  <label for="settings-password">Пароль</label>
+                  <input type="password" id="settings-password" placeholder="Введите пароль">
+                </div>
+
+                <button type="button" class="settings-submit">Применить настройки</button>
+              </div>
+            </div>
+
+            <div class="settings-image">
+              <img src="images/accountPage/profileImage.png" alt="Фото офиса">
+            </div>
+          </section>
+
+          <div class="popup-overlay" id="settings-popup" hidden>
+            <div class="popup popup-success">
+              <h3>Настройки применены</h3>
+              <button type="button" id="close-settings-popup">Закрыть</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="divider"></div>
+
+      <section class="projects">
+        <div class="projects-header">
+          <h2>Текущие проекты</h2>
+          <a class="underline-hover" href="#">Все проекты →</a>
+        </div>
+
+        <div class="projects-list">
+          <div class="project-row">
+            <div class="project-number">03</div>
+
+            <div class="project-info">
+              <b>E-com платформа</b>
+              <span>Пентест</span>
+            </div>
+
+            <div class="project-status">
+              <b>В работе</b>
+              <span>до 20.04.2026</span>
+            </div>
+
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+
+          <div class="project-row">
+            <div class="project-number">02</div>
+
+            <div class="project-info">
+              <b>Внутренняя инфраструктура</b>
+              <span>Аудит</span>
+            </div>
+
+            <div class="project-status">
+              <b>В работе</b>
+              <span>до 10.05.2026</span>
+            </div>
+
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+
+          <div class="project-row">
+            <div class="project-number">01</div>
+
+            <div class="project-info">
+              <b>Мобильное приложение</b>
+              <span>Red Team</span>
+            </div>
+
+            <div class="project-status">
+              <b>В работе</b>
+              <span>до 14.04.2026</span>
+            </div>
+
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+        </div>
+      </section>
+      <div class="divider"></div>
+      <section class="projects-info">
+        <div class="projects-header">
+          <h2>Последние заказы</h2>
+          <a class="underline-hover" href="#">Все заказы →</a>
+        </div>
+
+        <div class="projects-list">
+          <div class="project-item order-item">
+            <span class="order-number">№24</span>
+            <b class="order-name">Пентест</b>
+            <span class="order-price">500 000 ₽</span>
+            <span class="order-date">08.03.2026</span>
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+
+          <div class="project-item order-item">
+            <span class="order-number">№23</span>
+            <b class="order-name">Аудит</b>
+            <span class="order-price">-</span>
+            <span class="order-date">01.04.2026</span>
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+
+          <div class="project-item order-item">
+            <span class="order-number">№22</span>
+            <b class="order-name">Red Team</b>
+            <span class="order-price">750 000 ₽</span>
+            <span class="order-date">01.04.2026</span>
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+        </div>
+      </section>
+      <div class="divider"></div>
+      <section class="projects-info">
+        <div class="projects-header">
+          <h2>Отчёты</h2>
+          <a class="underline-hover" href="#">Все отчёты →</a>
+        </div>
+
+        <div class="projects-list">
+          <div class="report-item">
+            <div class="report-name">
+              <b>Отчёт по пентесту</b>
+              <span>E-com платформа</span>
+            </div>
+
+            <span class="report-date">08.03.2026</span>
+            <span class="report-size">12.4 МБ</span>
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+
+          <div class="report-item">
+            <div class="report-name">
+              <b>Отчёт по аудиту</b>
+              <span>Внутренняя инфраструктура</span>
+            </div>
+
+            <span class="report-date">08.03.2026</span>
+            <span class="report-size">15.7 МБ</span>
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+
+          <div class="report-item">
+            <div class="report-name">
+              <b>Отчёт по Red Team</b>
+              <span>Мобильное приложение</span>
+            </div>
+
+            <span class="report-date">08.03.2026</span>
+            <span class="report-size">12.5 МБ</span>
+            <a href="#" class="project-arrow underline-hover">----------></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-top">
+          <img src="images/logo.png" alt="Тёмный сектор" class="footer-logo">
+
+          <div class="languages">
+            <a href="#" class="underline-hover">RU</a>
+            <a href="#" class="underline-hover">EN</a>
+            <a href="#" class="underline-hover">DE</a>
+            <a href="#" class="underline-hover">FR</a>
+            <a href="#" class="underline-hover">ES</a>
+            <a href="#" class="underline-hover">IT</a>
+            <a href="#" class="underline-hover">PL</a>
+            <a href="#" class="underline-hover">JA</a>
+            <a href="#" class="underline-hover">ZH</a>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="cookie-info">
+          Сайт использует файлы <b class="underline-hover">cookie</b> для корректной работы и
+          улучшения качества обслуживания.
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="footer-bottom">
+          <p>© 2026, «Тёмный сектор»</p>
+
+          <div class="footer-links underline-hover">
+            <a href="#">Политика использования Cookies</a>
+            <span>|</span>
+            <a href="#">Политика конфиденциальности</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const tabButtons = document.querySelectorAll('.account-nav button');
+
+      const panels = {
+        profile: document.getElementById('profile-panel'),
+        team: document.getElementById('team-panel'),
+        settings: document.getElementById('settings-panel'),
+      };
+
+      tabButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const tab = button.dataset.tab;
+
+          tabButtons.forEach((btn) => {
+            btn.classList.remove('active');
+          });
+
+          button.classList.add('active');
+
+          Object.keys(panels).forEach((key) => {
+            panels[key].hidden = key !== tab;
+          });
+        });
+      });
+
+      const settingsButton = document.querySelector('.settings-submit');
+      const settingsPopup = document.getElementById('settings-popup');
+      const closeSettingsPopup = document.getElementById('close-settings-popup');
+
+      settingsButton.addEventListener('click', () => {
+        settingsPopup.hidden = false;
+      });
+
+      closeSettingsPopup.addEventListener('click', () => {
+        settingsPopup.hidden = true;
+      });
+    </script>
+  </body>
+</html>
